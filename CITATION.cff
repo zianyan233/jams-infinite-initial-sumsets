@@ -1,13 +1,12 @@
 cff-version: 1.2.0
-message: "Please cite the preprint and the original problem source."
+message: "Please cite the preprint, original problem source and prior affirmative solution (Hernández–Kousek–Radić, arXiv:2510.18788, Corollary C)."
 title: "One sequence of infinite sets for all initial sums"
 type: software
 authors:
   - given-names: Yuanhongde
     family-names: Wang
     orcid: "https://orcid.org/0009-0002-0915-1481"
-version: 1.0.0
+version: 1.0.1
 date-released: 2026-12-29
 repository-code: "https://github.com/zianyan233/jams-infinite-initial-sumsets"
 license-url: "https://github.com/zianyan233/jams-infinite-initial-sumsets/blob/main/LICENSE"
-doi: "10.5281/zenodo.25736614"

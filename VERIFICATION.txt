@@ -20,3 +20,9 @@ Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246c
 'InitialSums.fromRules' depends on axioms: [propext, Classical.choice, Quot.sound]
 'InitialSums.question81' depends on axioms: [propext, Classical.choice, Quot.sound]
 exit=0
+
+Citation correction v1.0.1: the Lean source and pinned dependencies
+are byte-for-byte unchanged from v1.0.0; the original pinned-toolchain
+result above is retained, not represented as a new pinned replay.
+The revised PDF was rebuilt in two passes with pdfLaTeX (TeX Live 2025/dev),
+shell escape disabled. Final pass completed with no warnings or errors.

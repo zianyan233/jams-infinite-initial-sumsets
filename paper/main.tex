@@ -1,5 +1,7 @@
 \documentclass[11pt]{article}
 \usepackage{amsmath,amssymb,amsthm}
+% Use the Computer Modern math-symbol section sign for portable typesetting.
+\DeclareTextSymbolDefault{\textsection}{OMS}
 \setlength{\textwidth}{6.2in}
 \setlength{\oddsidemargin}{.15in}
 \setlength{\textheight}{8.8in}
@@ -24,16 +26,16 @@
 \begin{document}
 \maketitle
 \begin{abstract}
-For every subset $A$ of the positive integers of positive upper Banach
-density there is a sequence of infinite sets whose first $k$ terms have
-sumset contained in $A$, simultaneously for all $k$. This gives an
-affirmative answer to Question 8.1 of Kra, Moreira, Richter and Robertson.
-We prove the result in countably infinite abelian groups, with positive
-upper Banach density of common translates for every finite initial
-rectangle. The proof interleaves two operations on finite cubes:
-increasing the dimension and enlarging a previously chosen row.
-A second box, recording only the longest prefix, keeps the next
-dimension available.
+We give an alternative proof of the positive-integer initial-sumset
+theorem of Hern\'andez, Kousek and Radi\'c
+\cite[Corollary C]{hkr}, which answered Question 8.1 of Kra, Moreira,
+Richter and Robertson. We prove the result for countably infinite
+abelian groups, with positive upper Banach density of common
+translates for every finite initial rectangle. Our proof uses
+finite-dimensional cube operations based on rotation factors and
+interleaves increasing the dimension with enlarging a previously
+chosen row. A second box, recording only the longest prefix, keeps
+the next dimension available. No priority claim is made.
 \end{abstract}
 
 \section{The question}
@@ -62,8 +64,34 @@ $t+F_1+\cdots+F_k\subset A$ has positive upper Banach density.
 
 The assertion \eqref{goal} for $\N$ is Question 8.1 of
 \cite[\S8.1]{kmrr} (accepted manuscript, p.~45), also
-Conjecture 2.10 of \cite{survey}. For a fixed length bound $K$,
-the density finite sums theorem \cite[Theorem 1.1]{dfst} gives all
+Conjecture 2.10 of \cite{survey}. It was answered affirmatively
+by Hern\'andez, Kousek and Radi\'c \cite[Corollary C]{hkr}.
+Their stronger Theorem A finds a single infinite set and translations
+depending on the number of summands; their proof uses progressive
+measures on an infinite product, lifted from the infinite-step
+pronilfactor. In contrast, our argument works with finite-dimensional
+cubes, extending and filling them in a diagonal schedule, using only
+rotation factors for the local operations. Theorem \ref{main} includes
+the countably infinite abelian group setting and records the
+common-translate property of the construction, without claiming
+priority for either.
+
+In fact, over $\N$ the common-translate property can also be obtained
+from \cite[Corollary C]{hkr}. In the shift system of Section 2,
+choose an invariant measure with $\mu(E)>0$, and a sequence of
+intervals on which $A$ has positive limiting density. By invariance
+and the reverse Fatou inequality for bounded functions, some
+$x\in\supp\mu$ has
+$A'=A\cap\{n:T^n x\in E\}$ of positive upper Banach density:
+the average, over $x$, of the densities of these intersections tends
+to a positive number along the chosen intervals. Every finite subset
+$F$ of $A'$ then has
+$\mu(\bigcap_{s\in F}T^{-s}E)>0$, since the clopen intersection
+contains $x$. The orbit-averaging argument of Section 2 turns this
+into positive upper Banach density of common translates in $A$.
+Apply Corollary C to $A'$.
+
+For a fixed length bound $K$, the density finite sums theorem \cite[Theorem 1.1]{dfst} gives all
 the first $K$ inclusions: split its infinite set into $K$ disjoint
 infinite parts and add the shift to the first. This argument does not
 give a single choice for unbounded $K$. Nor do we seek sums over
@@ -423,7 +451,7 @@ is (b) with the projected cylinder as $O$. The script proves the
 reduction from these local operations, not their ergodic-theoretic
 proof. The general group statement and the density of common
 translates are also paper-only. Run \texttt{sh verify.sh} for the
-Lean checks and cached typesetting. No external Lean proof is imported
+Lean checks and build the PDF separately with Tectonic or pdfLaTeX. No external Lean proof is imported
 from \cite{ls}.
 
 The Lean proof chooses a return outside $[-m,m]$ in round $m+1$,
@@ -446,5 +474,9 @@ The density finite sums theorem, \emph{Invent. Math.}
 \bibitem{ls} S. Li and Y. Su, Solutions to several problems on infinite
 sumset configurations, arXiv:2610.39637v1 (2026), especially
 \S\S2.4--2.9, pp.~12--21.
+\bibitem{hkr} F. Hern\'andez, I. Kousek and T. Radi\'c,
+On density analogs of Hindman's finite sums theorem,
+arXiv:2510.18788v1 (2025), Corollary C and \S3.2.
+DOI: 10.48550/arXiv.2510.18788.
 \end{thebibliography}
 \end{document}
