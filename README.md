@@ -1,6 +1,6 @@
 # One sequence of infinite sets for all initial sums
 
-Version 1.0.1 (citation correction) · [Previous version 1.0.0 on Zenodo](https://doi.org/10.5281/zenodo.25736614)
+[Version 1.0.1 (citation correction) on Zenodo](https://doi.org/10.5281/zenodo.25738402) · [Previous version 1.0.0 on Zenodo](https://doi.org/10.5281/zenodo.25736614)
 
 **Independent preprint · 29 December 2026** · [Yuanhongde Wang](https://orcid.org/0009-0002-0915-1481) · [Paper (PDF)](paper/main.pdf) · [LaTeX](paper/main.tex)
 

@@ -33,5 +33,7 @@
     }
   ],
   "scope": "[Kra–Moreira–Richter–Robertson, Question 8.1](https://wrap.warwick.ac.uk/id/eprint/178133/1/WRAP-Infinite-sumsets-sets-positive-density-23.pdf#page=46), already answered by [Hernández–Kousek–Radić, Corollary C](https://arxiv.org/abs/2510.18788). Alternative finite-cube paper proof, including countably infinite abelian groups and positive density of common translates of finite initial rectangles. Lean proves the positive-integer conclusion from explicit local dynamical inputs. No priority claim.",
-  "previousVersionDoi": "10.5281/zenodo.25736614"
+  "previousVersionDoi": "10.5281/zenodo.25736614",
+  "doi": "10.5281/zenodo.25738402",
+  "zenodoDoi": "10.5281/zenodo.25738402"
 }
