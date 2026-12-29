@@ -28,5 +28,7 @@
       "url": "https://arxiv.org/pdf/2610.39637#page=17"
     }
   ],
-  "scope": "[Kra–Moreira–Richter–Robertson, Question 8.1](https://wrap.warwick.ac.uk/id/eprint/178133/1/WRAP-Infinite-sumsets-sets-positive-density-23.pdf#page=46). Affirmative paper proof, including countably infinite abelian groups and positive density of common translates of finite initial rectangles. Lean proves the positive-integer conclusion from explicit local dynamical inputs."
+  "scope": "[Kra–Moreira–Richter–Robertson, Question 8.1](https://wrap.warwick.ac.uk/id/eprint/178133/1/WRAP-Infinite-sumsets-sets-positive-density-23.pdf#page=46). Affirmative paper proof, including countably infinite abelian groups and positive density of common translates of finite initial rectangles. Lean proves the positive-integer conclusion from explicit local dynamical inputs.",
+  "doi": "10.5281/zenodo.25736614",
+  "zenodoDoi": "10.5281/zenodo.25736614"
 }
