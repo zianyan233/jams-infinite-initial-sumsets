@@ -1,0 +1,32 @@
+{
+  "title": "One sequence of infinite sets for all initial sums",
+  "status": "preprint",
+  "date": "2026-12-29",
+  "version": "1.0.0",
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "pdf": "paper/main.pdf",
+  "tex": "paper/main.tex",
+  "license": "LicenseRef-AllRightsReserved-NoClaude",
+  "verification": "Lean 4.36.0, one module, 18 standard-axiom checks. InitialSums.question81 takes AnalyticInput explicitly. The shift construction, ergodic lifting and simultaneous return, general groups and common-translate density are paper-only. Cached untrusted Tectonic build passed.",
+  "problemSources": [
+    {
+      "label": "JAMS 37 (2024), 637–682 · §8.1, Question 8.1, accepted manuscript p. 45",
+      "url": "https://wrap.warwick.ac.uk/id/eprint/178133/1/WRAP-Infinite-sumsets-sets-positive-density-23.pdf#page=46"
+    },
+    {
+      "label": "Journal of the American Mathematical Society · Source article",
+      "url": "https://doi.org/10.1090/jams/1030"
+    },
+    {
+      "label": "Kra et al., survey · Conjecture 2.10",
+      "url": "https://arxiv.org/pdf/2311.06197#page=6"
+    },
+    {
+      "label": "Li–Su · local cube operations, proofs of Propositions 2.22–2.23",
+      "url": "https://arxiv.org/pdf/2610.39637#page=17"
+    }
+  ],
+  "scope": "[Kra–Moreira–Richter–Robertson, Question 8.1](https://wrap.warwick.ac.uk/id/eprint/178133/1/WRAP-Infinite-sumsets-sets-positive-density-23.pdf#page=46). Affirmative paper proof, including countably infinite abelian groups and positive density of common translates of finite initial rectangles. Lean proves the positive-integer conclusion from explicit local dynamical inputs."
+}

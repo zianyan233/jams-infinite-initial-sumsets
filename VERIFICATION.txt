@@ -1,0 +1,22 @@
+Local reproduction: sh verify.sh
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842 (prebuilt LEAN_PATH)
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'InitialSums.fill_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InitialSums.top_pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InitialSums.toRules' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InitialSums.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InitialSums.strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InitialSums.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InitialSums.beginLive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InitialSums.grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InitialSums.addOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InitialSums.sweep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InitialSums.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InitialSums.stepSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InitialSums.grows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InitialSums.escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InitialSums.fusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InitialSums.positiveEscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InitialSums.fromRules' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InitialSums.question81' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0

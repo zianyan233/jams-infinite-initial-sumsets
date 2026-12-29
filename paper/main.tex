@@ -1,0 +1,450 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm}
+\setlength{\textwidth}{6.2in}
+\setlength{\oddsidemargin}{.15in}
+\setlength{\textheight}{8.8in}
+\setlength{\topmargin}{-.55in}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{1em}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\N}{\mathbb N}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\G}{\Gamma}
+\newcommand{\av}{\mathop{\mathbb E}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\cyl}{\mathcal C}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\FF}{F{\o}lner}
+\newcommand{\push}{_*}
+\title{One sequence of infinite sets for all initial sums}
+\author{Yuanhongde Wang}
+\date{Research preprint}
+\begin{document}
+\maketitle
+\begin{abstract}
+For every subset $A$ of the positive integers of positive upper Banach
+density there is a sequence of infinite sets whose first $k$ terms have
+sumset contained in $A$, simultaneously for all $k$. This gives an
+affirmative answer to Question 8.1 of Kra, Moreira, Richter and Robertson.
+We prove the result in countably infinite abelian groups, with positive
+upper Banach density of common translates for every finite initial
+rectangle. The proof interleaves two operations on finite cubes:
+increasing the dimension and enlarging a previously chosen row.
+A second box, recording only the longest prefix, keeps the next
+dimension available.
+\end{abstract}
+
+\section{The question}
+Write $\N=\{1,2,\ldots\}$. For $A\subset\N$ let
+\[
+ d^*(A)=\limsup_{n\to\infty}\sup_{a\ge0}
+       \frac{|A\cap\{a+1,\ldots,a+n\}|}{n}.
+\]
+In a countably infinite abelian group $\G$, take instead the supremum
+over \FF\ sequences $(H_n)$ of $\limsup_n |A\cap H_n|/|H_n|$.
+Here $H_n$ are nonempty finite sets with
+$|(H_n+g)\triangle H_n|/|H_n|\to0$ for each $g\in\G$.
+Such sequences exist by taking boxes in successively larger finitely
+generated subgroups. Their sizes tend to infinity.
+
+\begin{theorem}\label{main}
+Let $A$ have positive upper Banach density in $\N$ or in $\G$.
+There are infinite sets $B_1,B_2,\ldots$ in the same space such that
+\begin{equation}\label{goal}
+ B_1+\cdots+B_k\subset A\qquad(k\ge1).
+\end{equation}
+Moreover, for any $k$ and finite nonempty $F_i\subset B_i$,
+$1\le i\le k$, the set of $t$ in that space with
+$t+F_1+\cdots+F_k\subset A$ has positive upper Banach density.
+\end{theorem}
+
+The assertion \eqref{goal} for $\N$ is Question 8.1 of
+\cite[\S8.1]{kmrr} (accepted manuscript, p.~45), also
+Conjecture 2.10 of \cite{survey}. For a fixed length bound $K$,
+the density finite sums theorem \cite[Theorem 1.1]{dfst} gives all
+the first $K$ inclusions: split its infinite set into $K$ disjoint
+infinite parts and add the shift to the first. This argument does not
+give a single choice for unbounded $K$. Nor do we seek sums over
+arbitrary subsets of indices: take the odd integers.
+
+Li and Su \cite[Theorem 2.1]{ls} obtain a sum of any prescribed number
+of infinite sets in the group setting. We use two local facts from
+their proof, not an inverse limit of their final sumsets. Specifically,
+the facts underlying our lemma below are Claim B in the proof of
+their Proposition 2.22 and the almost-everywhere construction in the
+proof of Proposition 2.23. We include derivations in Sections 3--4
+so that no conclusion depends on strengthening the statements of those
+propositions without proof. The passage to infinitely many prefixes
+is in Section 2.
+
+\section{Two boxes and the diagonal construction}
+Write $T^g$ for a continuous action by homeomorphisms on a compact
+metric space $X$. Take $X$ to be the orbit closure of $a=\one_A$
+in $\{0,1\}^{\G}$, with $(T^g x)(h)=x(h+g)$, and $E=\{x:x(0)=1\}$.
+There is an ergodic invariant probability $\mu$ with $\mu(E)>0$:
+an empirical limit along a suitable \FF\ subsequence has positive
+mass there, and one may take an extreme point of the compact face
+maximizing the mass of this clopen set. An invariant event of intermediate
+measure would split that point into two invariant probabilities.
+
+Index the $m$-cube $Y_m$ by subsets of $I_m=\{1,\ldots,m\}$:
+$Y_m=X^{\mathcal P(I_m)}$, with diagonal action. Write $L_i,U_i$ for
+the lower and upper face maps, indexed by $S\subset I_m\setminus\{i\}$,
+reading $S$ and $S\cup\{i\}$ respectively. A datum is a pair
+$(w,\lambda)$ on $Y_m$ with
+\begin{enumerate}
+\item $w_\varnothing=a$, $\lambda$ ergodic invariant,
+$\supp\lambda\subset\overline{\{T^g w:g\in\G\}}$;
+\item each vertex marginal $\mu$;
+\item $(L_i)\push\lambda=(U_i)\push\lambda=\nu_i$ and
+$U_i w\in\supp\nu_i$ for every $i$.
+\end{enumerate}
+In dimension zero take $(a,\mu)$. Our orbit-closure condition suffices
+in place of genericity along a specified sequence.
+
+\begin{lemma}[Local cube operations]\label{ops}
+For any datum the following hold.
+\begin{enumerate}
+\item[(a)] For $\lambda$-almost every $x$, there is a datum
+$((w,x),\lambda')$ in dimension $m+1$ with both new face marginals
+$\lambda$.
+\item[(b)] For $i\in I_m$, a neighborhood $O$ of $U_i w$ and an open
+product box $V\subset Y_m$ of positive $\lambda$-measure, infinitely
+many $b\in\G$ satisfy
+\[
+ T^b L_iw\in O,\qquad
+ \lambda\{x\in V:T^bL_ix\in U_i(V)\}>0 .
+\]
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}[Proof of Theorem \ref{main} assuming Lemma \ref{ops}]
+At dimension $m$ keep finite rows $D_1,\dots,D_m$, initially empty
+when introduced. A test $(S,t)$ on $y$ means $T^t y_S\in E$.
+For $0\le j\le m$ let $P_j$ be the list of all tests
+\[
+ S\subset I_j,\qquad t=\sum_{r\in I_j\setminus S}d_r,
+ \qquad d_r\in D_r .
+\]
+Thus an empty row must be in $S$; the empty sum is zero.
+For a list $P$ let $\cyl(P)$ denote the box satisfying all its tests.
+Keep the two conditions
+\begin{equation}\label{inv}
+ w\in\cyl(P_1\cup\cdots\cup P_m),\qquad
+ \lambda(\cyl(P_m))>0 .
+\end{equation}
+Initially the first condition is void and the second is $\mu(E)>0$.
+Crucially, the second box need not impose the shorter prefixes.
+
+\emph{Start a new row.} Choose $x\in\cyl(P_m)$ as in part (a).
+All old tests at $w$ still hold on the bottom. Since $D_{m+1}$
+starts empty, $P_{m+1}$ consists exactly of the tests in $P_m$
+with $m+1$ inserted in $S$. These hold on the top $x$, and the
+new box has measure $\lambda(\cyl(P_m))$ by the top marginal.
+
+\emph{Enlarge row $i$.} When adding $b$ to $D_i$, a list $P_j$
+retains all old tests and acquires precisely the following tests,
+up to repetitions:
+\begin{equation}\label{fill}
+ (S\setminus\{i\},t+b)\qquad ((S,t)\in P_j,\ i\in S).
+\end{equation}
+Indeed, replace the new occurrence of $b$ by a hole in position $i$.
+This uses commutativity and the fact that each row occurs only once.
+Apply (b) with $O=U_i(\cyl(P_1\cup\cdots\cup P_m))$ and
+$V=\cyl(P_m)$. The projection of a nonempty box keeps exactly
+the conditions on the selected face. The first return gives
+\eqref{fill} at $w$ for every prefix. The second gives positive measure
+for the enlarged list at length $m$, since it imposes the old box
+and exactly its new tests. Choose $b$ outside the finite union of
+all rows. This proves \eqref{inv} after either operation.
+
+In round $m=1,2,\ldots$, start row $m$ and then enlarge each of
+rows $1,\ldots,m$ once. Each union $B_i$ is infinite. For any fixed
+tuple of choices from the first $k$ unions there is a round after
+which they are all present. Its test with $S=\varnothing$ in $P_k$
+gives \eqref{goal} because $w_\varnothing=a$.
+
+For the extra assertion, take a round $m\ge k$ containing every
+$F_i$. In $P_m$ use the holes $S=I_m\setminus I_k$. The marginal
+at $S$ and \eqref{inv} give
+\[
+ \mu\left(\bigcap_{s\in F_1+\cdots+F_k}T^{-s}E\right)>0.
+\]
+For this clopen intersection $H$ and any finite nonempty $Q\subset\G$,
+the average of $\one_H(T^q y)$ over $q\in Q$ attains at least
+$\mu(H)$ at some $y$ by invariance, hence also on the dense orbit of
+$a$ by local constancy. Translating each set in a \FF\ sequence
+accordingly proves positive upper Banach density.
+
+Finally embed $A\subset\N$ in $\Z$, using long positive intervals.
+For each $i$, fix one element in each preceding row. By \eqref{goal}
+the whole $i$-th row is bounded below by one minus their sum.
+Deleting its nonpositive terms therefore leaves an infinite set.
+The common translates for any fixed finite rectangle are bounded
+below as well. Applying the preceding averaging argument to length-$n$
+intervals and losing at most a fixed number of nonpositive translates
+gives the assertion in $\N$ (move the interval to start at $1$ if
+necessary).
+\end{proof}
+
+\section{Rotations and support}
+We supply the finite-dimensional ingredients, following the method
+of \cite[\S2]{ls}. All probabilities below are Borel probabilities
+on compact metric spaces. We use standard Hilbert space spectral theory,
+Haar measure and disintegration. Here are details of the particular
+consequences needed.
+
+For an ergodic system $(Y,\lambda)$ write $U^g f=f\circ T^g$.
+The closed span of the eigenfunctions is the space of functions
+of a rotation $\kappa:Y\to K$ with Haar distribution $dz$,
+$\kappa(T^g y)=\kappa(y)+\alpha(g)$ a.e., and $\alpha(\G)$ dense.
+Indeed, each eigenfunction has constant modulus, each eigenspace
+is one-dimensional by taking ratios, and there are at most countably
+many orthogonal eigenspaces. Take the tuple of normalized eigenfunctions
+in a product of circles. Its image modulo the closure of the tuple
+of eigenvalues of the action is a.e. constant by ergodicity.
+Translate to that closed subgroup $K$; invariance implies Haar law.
+Character polynomials in the coordinates are dense and consist of
+linear combinations of eigenfunctions. We call this the rotation
+factor. Any equivariant factor $P$ to another ergodic system with
+rotation map $\iota$ induces
+\begin{equation}\label{factor}
+ \iota(Py)=\chi(\kappa(y))+c\quad\text{a.e.}
+\end{equation}
+Indeed each pulled-back coordinate is a constant times the corresponding
+eigenfunction. The coordinate projection maps the dense rotation
+subgroup onto the target rotation subgroup, hence gives a continuous
+surjection $\chi$ independent of $P$ for the same target.
+
+Write $\lambda_z$ for the conditional laws over $\kappa$ and set
+\[
+ J_s^\lambda=\int_K\lambda_z\otimes\lambda_{z+s}\,dz .
+\]
+For every fixed $s$ this is an invariant joining with marginals
+$\lambda$: null exceptions in the equivariance of conditional laws
+remain null under translation. For any factor $P$ as above,
+\begin{equation}\label{project}
+ (P\times P)\push J_s^\lambda=J_{\chi(s)}^{P\push\lambda}.
+\end{equation}
+To see this, the projection of $f\circ P$ onto the eigenfunction
+span is the pullback of the corresponding projection of $f$:
+the pullback subspace is reducing and its orthogonal projection
+takes an eigenfunction to zero or to an eigenfunction with the same
+eigenvalue. Apply \eqref{factor} to the two conditional expectations
+in the joining integral and use Haar pushforward.
+
+We record two averaging facts. Averages of a unitary representation
+along any \FF\ sequence converge strongly to the invariant projection:
+on differences $v-U^h v$ this follows from the boundary estimate,
+and these differences span a dense subspace of the orthogonal
+complement. For the diagonal action on $Y^2$, the invariant functions
+are exactly the functions of $\kappa(y')-\kappa(y)$. Indeed an
+invariant square-integrable kernel defines a Hilbert--Schmidt
+operator commuting with every $U^g$. The nonzero singular subspaces
+are finite dimensional and invariant, so simultaneous diagonalization
+puts them in the eigenfunction span. Simplicity of the eigenspaces
+leaves only kernels $e(y)\overline{e(y')}$ and their closed span,
+giving the assertion. Consequently:
+\begin{enumerate}
+\item $J_s^\lambda$ is ergodic for Haar-a.e. $s$. In fact it is the
+conditional law of $\lambda^2$ given the difference $s$, by Fubini.
+For countably many uniformly dense continuous tests take a common
+subsequence along which their diagonal averages converge a.e. to
+their conditional integrals (by $L^2$ convergence). Disintegrating,
+for a.e. $s$ these averages converge $J_s^\lambda$-a.e. to constants,
+hence in $L^2(J_s^\lambda)$ by boundedness. The invariant projection
+therefore has only constants in its range.
+\item If $f$ is orthogonal to the eigenfunctions, then for any $h\in L^2$
+\begin{equation}\label{mix}
+ \av_{g\in H_n}|\langle U^g f,h\rangle|^2\longrightarrow0 .
+\end{equation}
+Apply diagonal averaging to $f\otimes\overline f$ against
+$h\otimes\overline h$. In particular, for uniformly bounded scalar
+weights $c_g$, $\av_{g\in H_n}c_g U^g f\to0$ in norm: expand its
+squared norm, bounding the absolute correlations at $g-g'$ by
+Cauchy--Schwarz and \eqref{mix} uniformly on $H_n-g'$.
+Uniformity follows since any such sequence of translates is \FF.
+\end{enumerate}
+
+\begin{lemma}[Choosing and locating a phase]\label{phase}
+Suppose $\supp\lambda$ lies in the orbit closure of $w$. For a
+rotation factor as above there exist $d$ and a \FF\ sequence along
+which $(T^g w,d+\alpha(g))$ has empirical limit the graph law
+$\rho=(\mathrm{id},\kappa)\push\lambda$.
+If $(p,\theta)$ is generic in this sense for $\rho$ and $p\in\supp\lambda$,
+then $(p,\theta)\in\supp\rho$.
+\end{lemma}
+\begin{proof}
+The graph law is ergodic. By mean convergence and subsequence
+extraction for a countable dense family, take a generic pair
+$(y,z)$ with $y\in\supp\lambda$ along some $(H_n)$. Choose $h_n$
+so that $T^{g+h_n}w$ is within $1/n$ of $T^g y$ simultaneously for
+$g\in H_n$, by continuity and orbit closure. Pass to a subsequence
+with $\alpha(h_n)\to u$ and take $d=z-u$ and $H_n+h_n$.
+Uniform continuity gives the first assertion.
+
+For the second, $\Sigma=\supp\rho$ projects onto $\supp\lambda$ by
+compactness. Take $(p,\theta_0)\in\Sigma$ and let $R$ add
+$\theta-\theta_0$ vertically. The closed invariant $R\Sigma$
+contains the orbit of $(p,\theta)$, hence $\Sigma$ by genericity.
+Thus $R^{-n}\Sigma\subset\Sigma$ for $n\ge1$. Positive powers of a
+compact group element approach the identity along an unbounded
+sequence (take differences in a converging subsequence). Hence $R$
+is a limit of negative powers and $R\Sigma\subset\Sigma$.
+\end{proof}
+
+\begin{lemma}[Support in a joining]\label{join}
+If $(p,\theta)\in\supp\rho$, then for $\rho$-almost every $(q,\phi)$,
+$(p,q)\in\supp J^\lambda_{\phi-\theta}$.
+\end{lemma}
+\begin{proof}
+Take basic open sets $D\ni p$ and $B$, and set $f(z)=\lambda_z(D)$,
+$h(z)=\lambda_z(B)$. Let
+$C=\{s:\int f(z)h(z+s)\,dz=0\}$. The nonnegative continuous function
+$z\mapsto\int_C h(z+s)\,ds$ integrates to zero against $f(z)\,dz$.
+Continuity follows from translation continuity in $L^1$.
+As $\theta$ belongs to the support of this latter measure by the
+graph support assumption, the function vanishes there. This says
+exactly that $q\in B,\ \phi-\theta\in C$ has graph probability zero.
+Take the union over a countable base.
+\end{proof}
+
+\section{Verification of the local operations}
+\begin{proof}[Proof of Lemma \ref{ops}(a)]
+Apply Lemma \ref{phase} on $Y=Y_m$ with its full rotation $\kappa$.
+Fix $d$ and the resulting averaging sets $H_n$. For $\lambda$-almost
+every $x$ put $s=\kappa(x)-d$. We claim that along a common subsequence
+$(w,x)$ is generic for $J_s^\lambda$.
+
+For continuous $f,h$ consider the averages
+\[
+ \av_{g\in H_n} f(T^g w)h(T^g x).
+\]
+As functions of $x$ they converge in $L^2(\lambda)$ to
+$J_{\kappa(x)-d}^\lambda(f\otimes h)$. Indeed the component of $h$
+orthogonal to the rotation contributes zero in the limit by
+\eqref{mix} and has zero conditional expectation. For
+$h=H\circ\kappa$ with $H$ continuous, the graph limit gives
+$\int f(y)H(\kappa(y)+\kappa(x)-d)\,d\lambda(y)$ for a.e. $x$,
+as required. Bounded convergence and then density suffice:
+both operators in $h$ have norm at most $\|f\|_\infty$ by invariance
+and the joining marginal. Extract a subsequence for a countable dense
+family of tensor tests. This proves the claim, in particular the
+orbit-closure condition. Haar distribution of $s$ gives ergodicity
+almost surely.
+
+The new face marginals are $\lambda$, and $x\in\supp\lambda$ almost
+surely. For an old direction $i$, \eqref{project} applied to $L_i,U_i$
+gives equal face laws $J_{\chi_i(s)}^{\nu_i}$. Write
+$\iota_i U_i=\chi_i\kappa+c_i$ a.e. By projecting the graph limit,
+\[
+ (U_iw,\chi_i(d)+c_i)
+ \quad\text{is generic for the graph law of }\iota_i .
+\]
+Since $U_iw\in\supp\nu_i$, Lemma \ref{phase} puts this pair in the
+graph support. Now $(U_i x,\iota_i U_i x)$ has that graph law, and
+the phase difference is $\chi_i(s)$. Lemma \ref{join} gives
+$(U_i w,U_i x)\in\supp J_{\chi_i(s)}^{\nu_i}$ a.s. Intersecting the
+finitely many full-measure events completes the extension.
+\end{proof}
+
+\begin{proof}[Proof of Lemma \ref{ops}(b)]
+Abbreviate $L=L_i$, $U=U_i$, $\nu=\nu_i$ and let $\iota$ denote
+the rotation of $\nu$, with increment $\beta(g)$. By ergodicity
+$\iota U-\iota L=r$ a.e. for a constant $r$. Apply Lemma \ref{phase}
+to $\iota L$ on $Y_m$, obtaining phase $z$. Projecting the graph
+limit to either face gives generic pairs $(Lw,z)$ and $(Uw,z+r)$
+for the graph law of $\iota$ along the same sequence. The second
+belongs to its support. Thus for every open neighborhood $D$ of
+zero the times
+\[
+ T^bLw\in O,\qquad \beta(b)\in r+D
+\]
+have positive lower density along that sequence, by the first
+generic pair and the open-set lower bound (shrink $O$ to be open).
+
+Set $f=\one_{U(V)}$ and let its rotation projection be
+$H\circ\iota$. We have
+$\eta=\int_V H(\iota Ux)\,d\lambda(x)>0$: the conditional expectation
+of an indicator is positive almost everywhere on the indicated set,
+$U\push\lambda=\nu$ and $V\subset U^{-1}U(V)$.
+When $\beta(b)$ is sufficiently close to $r$,
+\[
+ \left|\int_V H(\iota Lx+\beta(b))\,d\lambda(x)-\eta\right|
+ \le \|H(\cdot+\beta(b)-r)-H\|_1<\eta/3 .
+\]
+The remaining part $(f-H\circ\iota)\circ L$ is orthogonal to the
+rotation of $\lambda$ by the reducing-subspace argument above.
+By \eqref{mix}, except on a set of density zero along the same
+sequence, its translate has integral over $V$ of absolute value
+less than $\eta/3$. Intersecting with the positive-density times
+gives infinitely many $b$ with $\int_V f(T^bLx)\,d\lambda(x)>0$.
+\end{proof}
+
+Two possible pitfalls in this proof are worth pointing out. First,
+the phase attached to $w$ is chosen by approximation, not by
+evaluating a measurable eigenfunction at an exceptional point.
+There is no requirement that $w$ belong to the support. Second, in
+part (b) the neighborhood $O$ and the positive box $V$ are independent
+inputs. Two unrelated infinite sets of returns would not suffice.
+The common averaging sequence and the zero-density exception are what
+permit one integer (or group element) to do both jobs.
+
+\clearpage
+\section{Scope and reproducibility}
+A simple check is $A=2\N-1$. The first row must consist of odd
+integers, while every subsequent row must consist of even integers:
+subtract a sum of length $i-1$ from its extension of length $i$.
+This is consistent with the construction, in which tests for a
+new length are imposed only after inserting the new direction.
+The test at length zero is a condition on the measure and
+does not assert $0\in A$.
+
+
+No uniform size or growth estimate for the rows is asserted. The
+argument does not produce a single infinite set with all its finite
+sums in a translate of $A$. In particular it does not answer Questions
+2.11 and 2.12 of \cite{survey}.
+
+\paragraph{Formal coverage.} The companion file \texttt{Key.lean} uses indices starting at zero.
+It proves the two finite test identities, preservation of \eqref{inv},
+the infinite construction and the positive-integer conclusion
+\eqref{goal}, conditional on an explicit \texttt{AnalyticInput}.
+For its interpretation, encode a cube $y$ by the truth values of
+$T^t y_S\in E$, false on invalid vertices. Use the data of Section 2
+for \texttt{Dynamics.D}; call a set of encodings large if its preimage
+contains a Borel set of positive measure. This convention covers even
+arbitrary sets of encodings. The base is the shift construction,
+\texttt{stack} follows from (a) by choosing the upper face in that
+Borel subset and using its marginal, and \texttt{simultaneous}
+is (b) with the projected cylinder as $O$. The script proves the
+reduction from these local operations, not their ergodic-theoretic
+proof. The general group statement and the density of common
+translates are also paper-only. Run \texttt{sh verify.sh} for the
+Lean checks and cached typesetting. No external Lean proof is imported
+from \cite{ls}.
+
+The Lean proof chooses a return outside $[-m,m]$ in round $m+1$,
+rather than outside all previous rows. This still yields unbounded
+absolute values in every row. The fixed-prefix lower bound then gives
+unbounded positive values. In particular the infinitude check is not
+a count of rounds in which a row is visited.
+
+\begin{thebibliography}{9}
+\bibitem{kmrr} B. Kra, J. Moreira, F. K. Richter and D. Robertson,
+Infinite sumsets in sets with positive density,
+\emph{J. Amer. Math. Soc.} \textbf{37} (2024), 637--682.
+DOI: 10.1090/jams/1030. Question 8.1; see also arXiv:2206.01786.
+\bibitem{survey} B. Kra, J. Moreira, F. K. Richter and D. Robertson,
+Problems on infinite sumset configurations in the integers and beyond,
+arXiv:2311.06197, \S2, Conjecture 2.10.
+\bibitem{dfst} B. Kra, J. Moreira, F. K. Richter and D. Robertson,
+The density finite sums theorem, \emph{Invent. Math.}
+\textbf{243} (2026). DOI: 10.1007/s00222-025-01371-8.
+\bibitem{ls} S. Li and Y. Su, Solutions to several problems on infinite
+sumset configurations, arXiv:2610.39637v1 (2026), especially
+\S\S2.4--2.9, pp.~12--21.
+\end{thebibliography}
+\end{document}
